@@ -1,0 +1,30 @@
+// Variables
+$primary: #6c5ce7;
+$secondary: #a29bfe;
+$accent: #fd79a8;
+$dark: #1a1a2e;
+$darker: #25163e;
+$light: #e2e2e2;
+$text: #f1f1f1;
+$gradient: linear-gradient(135deg, $primary, $accent);
+
+// Fonts
+@font-face {
+  font-family: playbold;
+  src: url('../font/Play-Bold.ttf');
+}
+
+@font-face {
+  font-family: playregular;
+  src: url('../font/Play-Regular.ttf');
+}
+
+@font-face {
+  font-family: jersey1;
+  src: url('../font/Jersey10-Regular.ttf');
+}
+
+@font-face {
+  font-family: jersey2;
+  src: url('../font/Jersey15-Regular.ttf');
+}
